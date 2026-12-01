@@ -695,9 +695,13 @@ void loop() {
 ```
 <img width="400" src="https://github.com/user-attachments/assets/4999269d-c259-4a2c-8ce7-543adac232cd" />  
 
+## 01/12/26 Notes (week 8)
+
+This week we spent the first half showcasing previous final projects for inspiration for our own projects.  
+My current idea is to make a 'wireless' piano, where a hidden ultrasonic sensor detects the distance of pressed keys and plays notes. It would be encased in a box, and hopefully everything can be crafted with card and hot glue.  
+I don't want to go for anything too complicated since I am leaving at the end of December.  
 
 
-
-## XX/11/26 Notes (week X)
+## XX/12/26 Notes (week X)
 
 scientists reveal the hi
