@@ -724,6 +724,8 @@ void loop(){
 
 `*` python code not included  
 
+I could not get the blinking code to work :(  
+
 ## XX/12/26 Notes (week X)
 
 scientists reveal the hi
