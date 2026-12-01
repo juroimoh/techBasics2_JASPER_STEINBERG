@@ -259,7 +259,7 @@ void loop() {
     digitalWrite(soundPin, HIGH);
   } else { (distance > 30); {
     digitalWrite(soundPin, LOW);
-  }} // Not sure if this is correct, but this gets rid of any error messages.
+  }} // Not sure if this is correct, but this line gets rid of any error messages.
   delay(500);
 }
 ```
