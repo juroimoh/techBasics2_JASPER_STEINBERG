@@ -180,7 +180,7 @@ Detecting light using a photoresistor using the same code as above (we detect us
 
 Introduction to sound!
 
-**Active Buzzer:** Produces sound directly when connectefd to power (built in oscillator, defined pitch).  
+**Active Buzzer:** Produces sound directly when connected to power (built in oscillator, defined pitch).  
 **Passive Buzzer:** Requires a signal in order to make a sound.  
 
 Basic sound on a passive buzzer:
