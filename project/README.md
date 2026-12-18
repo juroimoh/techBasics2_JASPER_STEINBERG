@@ -1,6 +1,7 @@
 # The Wireless Piano
 
-<img height="400" src="https://github.com/user-attachments/assets/f601c5b9-1818-4bb1-89d8-fe41304bf5f0" />
+<img height="400" alt="IMG_7791-bg0 Large" src="https://github.com/user-attachments/assets/2b14709b-ce2f-4bbb-b2ff-6075e6591373" />
+
 
 
 yep woah
