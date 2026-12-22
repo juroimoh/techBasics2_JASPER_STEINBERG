@@ -1,3 +1,5 @@
+Arduino IDE Code:
+```
 const int trigPin = 9;
 const int echoPin = 10;
 const int soundPin = 2;
@@ -82,3 +84,4 @@ void loop() {
 
   delay(60); // Basic delay
 }
+```
