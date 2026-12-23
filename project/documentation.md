@@ -1,4 +1,4 @@
-<img width="1322" height="928" alt="image" src="https://github.com/user-attachments/assets/06969e0c-acba-4db4-838a-41e261c404de" /># Project Documentation
+# Project Documentation
 
 <img height="200" src="https://github.com/user-attachments/assets/2b14709b-ce2f-4bbb-b2ff-6075e6591373" />  
 
@@ -15,7 +15,7 @@ Sometimes for creative projects, I have a strong vision for the finished product
 
 Apart from the weighted keys, this is very close to what I made. Since I was leaving in December, and had to have my project finished by then (since I had to return the Arduino kit), I knew I had to go for something a bit simpler than usual.  
 
-<img height="200" alt="Final concept artwork" src="https://github.com/user-attachments/assets/ced55a2f-72c8-4770-bf3d-1954f02c1a81" />
+<img height="300" alt="Final concept artwork" src="https://github.com/user-attachments/assets/ced55a2f-72c8-4770-bf3d-1954f02c1a81" />
 
 `Fig 1: Final concept artwork`
 
