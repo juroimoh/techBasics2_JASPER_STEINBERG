@@ -14,4 +14,6 @@ Please email me if a more detailed walkthrough of the project and it's issues is
 
 > This project was completed on the 20th of December, 2026. The next day I left Lüneburg to prepare for the Hong Kong double-degree program. Therefore, I was unable to tinker and add new features, since I didn't have the time :(
 
-wawa
+---
+_Wireless Piano_
+2026 juroimoh
