@@ -52,7 +52,35 @@ Figure 4 shows the frame of the piano finished, however the internal the panels 
 
 `Fig 6, 7: Designing the keys`
 
-Drafting the shape of the keys was difficult, bla blaableh
+Drafting the shape of the keys was difficult. This was something I should have probably measured out before beginning to craft. The concept in Figure 1 was made mainly to showcase the functionality of the piano, and not as a 1:1 recreation. It became clear when designing that the keys in the initial sketch would not suffice. With a little planning, the clear winner was the middle design in Figure 7, alongside adding spokes for the keys to rest on.
+
+<img height="350" alt="Construction of keys" src="https://github.com/user-attachments/assets/e367c7a8-3c43-47de-a3ad-fd0dca318fea" />
+<img height="350" alt="Construction of keys" src="https://github.com/user-attachments/assets/498b85c2-a55d-45de-9c56-6fe6747908bc" />
+
+`Fig 8, 9: Construction of keys`
+
+The shape of the keys were convenient to cut, since a rectangle could turn into two keys. To try to improve balance on the final design, I decided to cut four separate key 'panels' and glue them together to form one key (seen in Figure 9), instead of using a separate piece for the surface of the key (as seen in Figure 1). I decided to make 8 keys, which allows for a full octatonic scale to be played.
+
+<img height="350" alt="Key showcase" src="https://github.com/user-attachments/assets/1e33f525-9840-4bb5-a428-31183b14a3c5" />
+
+`Fig 10: Key showcase`
+
+Figure 10 shows the keys in the piano on the spokes made of skewers. The two spokes on either side prevent the key from being pressed too far down and allow the keys to return to a flat resting position. The panel where the ultrasonic sensor should sit is only for testing, the placements of the skewers, and then transferred onto the real panel once everything fits right.
+
+<img height="350" alt="Potential railing for the keys" src="https://github.com/user-attachments/assets/0ad1e198-2525-442a-b756-ad5f0d2bc65f" />
+<img height="350" alt="Potential railing for the keys" src="https://github.com/user-attachments/assets/6169957a-f2b2-46ce-baba-07f454fa863f" />
+
+`Fig 11, 12: Potential railing for the keys`
+
+One of the biggest challenges was deciding how to hold the keys in place. Figure 11 was one idea, using cardboard to fill the space inbetween the keys, but this caused too many friction points and room for problems. Since I had many skewers remaining, I settled on the design in Figure 12, where each key is held in place with two diagonal skewers.
+
+<img height="350" alt="Piano with keys in place" src="https://github.com/user-attachments/assets/5d805bdd-d434-4cff-8962-e2f51c4326a3" />
+
+`Fig 13: Piano with keys in place`
+
+Here the keys are now fully glued in place along with the railings made from skewers. The two gaps at the top of the piano come from errors with measuring, and were later filled in with two cut skewers and hot glue, seen in the demo video and promotional picture used in the `README.md`.  
+
+After fitting the back panel into place, fitting the ultrasonic sensor in place, and connecting the wiring, the piano is complete.  
 
 ## Challenges
 
