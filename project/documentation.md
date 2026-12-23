@@ -67,7 +67,7 @@ The shape of the keys were convenient to cut, since a rectangle could turn into 
 
 `Fig 10: Key showcase`
 
-Figure 10 shows the keys in the piano on the spokes made of skewers. The two spokes on either side prevent the key from being pressed too far down and allow the keys to return to a flat resting position. The panel where the ultrasonic sensor should sit is only for testing, the placements of the skewers, and then transferred onto the real panel once everything fits right.
+Figure 10 shows the keys in the piano on the spokes made of wooden cooking skewers. The two spokes on either side prevent the key from being pressed too far down and allow the keys to return to a flat resting position. The panel where the ultrasonic sensor should sit is only for testing, the placements of the skewers, and then transferred onto the real panel once everything fits right.
 
 <img height="350" alt="Potential railing for the keys" src="https://github.com/user-attachments/assets/0ad1e198-2525-442a-b756-ad5f0d2bc65f" />
 <img height="350" alt="Potential railing for the keys" src="https://github.com/user-attachments/assets/6169957a-f2b2-46ce-baba-07f454fa863f" />
@@ -84,11 +84,17 @@ Here the keys are now fully glued in place along with the railings made from ske
 
 After fitting the back panel into place, fitting the ultrasonic sensor in place, and connecting the wiring, the piano is complete.  
 
+The development process does not show the development for the wiring, since it was mainly all already taught in class. The showcase video features the wiring in the back. Two speakers were placed inside the piano on either side instead of buzzers for a better and louder sound (and for the potential to add another ultrasonic sensor on the other side which I never got to test).
+
 ## Challenges
 
-This is a collection of challenges and solutions that popped up throughout the Development Process.
+This is a collection of challenges and solutions that popped up throughout the development process. Many challenges have already been covered in the previous section, but will be collected here for organization.
 
-hi
+1. Working with cardboard → Buying proper card
+2. Planning the key shape and position → Drafting with replacement panels
+3. Holding the keys in place → Diagonal skewer railings
+4. Gaps in the card, incorrect measurements, and loosening of hot glue → More hot glue
+5. Wires not properly holding in place → Leaving the back open, and forming longer wires to remove strain
 
 ## Limitations and Improvements
 
