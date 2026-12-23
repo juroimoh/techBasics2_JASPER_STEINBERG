@@ -23,6 +23,8 @@ Pictured above is the first visualization of the piano, where the ultrasonic sen
 
 ## Development Process
 
+After verifying that the ultrasonic sensor measured accurately (using code from `learning_log.md`), I could get to work.
+
 <img height="350" alt="Cutting the boards" src="https://github.com/user-attachments/assets/b7f43f8a-3b26-4c9c-b5ab-a00fcf0cff66" />
 
 `Fig 2: Cutting the boards`
@@ -84,12 +86,31 @@ After fitting the back panel into place, fitting the ultrasonic sensor in place,
 
 ## Challenges
 
+This is a collection of challenges and solutions that popped up throughout the Development Process.
 
+hi
 
 ## Limitations and Improvements
 
+There are a few limitations (or 'issues') with the final product, that I had no time to improve. I have a video showcasing these issues, but have decided not to link it here, since it isn't edited or made particularly well.  
 
+1. The first note is too close for the sensor to detect, returning a value of around 5 centimeters instead of 1-2.
+2. The last note is too close to the panel at the end, resulting in no change in measurement when pressed.
+4. The sensor is sensitive, and sometimes detects a key when none is pressed (presumably from the ultrasonic sound pulses bouncing around the enclosure and returning an unwanted value).
+5. Even with the railings, the keys can still wobble side to side, with a change of being detected as another key.
+
+Some improvements would be easier to add than others.  
+
+1. More railing along the back of the keys, preventing the wobbling.
+2. A button on top to turn on and off the piano.
+3. An oscillator with multiple note scales bound to different values of the oscillator, with sound feedback when a new scale has been selected. 
 
 ## Final Thoughts
 
-put ai disclosure here as a line
+This project was a lot of fun, especially the engineering of the initial idea, and theorizing how I could, without mechanics, make a 'fully functional' piano. I have never worked with electronics before (apart from the fundamentals in physics class in grade 10), and I am satisfied with my growth in working with wires and breadboards, but I think I prefer coding with Python in Tech Basics I 😋
+
+> AI Disclosure: Artificial Intelligence was used nowhere in the design / idea generation process, and only briefly when coding to fix an error, and to supply the frequencies to play different scales for the songs in the project video.  
+
+---
+_Wireless Piano_  
+2026 juroimoh
